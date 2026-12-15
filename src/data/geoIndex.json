@@ -1,0 +1,5753 @@
+{
+  "municipalities": [
+    {
+      "psgc": "806401000",
+      "name": "Anahawan",
+      "rawName": "Anahawan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 14,
+      "districtCount": 3,
+      "centroid": [
+        125.24157,
+        10.28763
+      ]
+    },
+    {
+      "psgc": "806402000",
+      "name": "Bontoc",
+      "rawName": "Bontoc",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 40,
+      "districtCount": 4,
+      "centroid": [
+        124.92644,
+        10.34983
+      ]
+    },
+    {
+      "psgc": "806403000",
+      "name": "Hinunangan",
+      "rawName": "Hinunangan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 40,
+      "districtCount": 4,
+      "centroid": [
+        125.1648,
+        10.40291
+      ]
+    },
+    {
+      "psgc": "806404000",
+      "name": "Hinundayan",
+      "rawName": "Hinundayan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 17,
+      "districtCount": 3,
+      "centroid": [
+        125.24217,
+        10.35252
+      ]
+    },
+    {
+      "psgc": "806405000",
+      "name": "Libagon",
+      "rawName": "Libagon",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 14,
+      "districtCount": 3,
+      "centroid": [
+        125.06346,
+        10.32049
+      ]
+    },
+    {
+      "psgc": "806406000",
+      "name": "Liloan",
+      "rawName": "Liloan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 24,
+      "districtCount": 3,
+      "centroid": [
+        125.17345,
+        10.11611
+      ]
+    },
+    {
+      "psgc": "806407000",
+      "name": "Maasin City",
+      "rawName": "City of Maasin",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Maasin City Division",
+      "barangayCount": 70,
+      "districtCount": 10,
+      "centroid": [
+        124.84485,
+        10.19358
+      ]
+    },
+    {
+      "psgc": "806408000",
+      "name": "Macrohon",
+      "rawName": "Macrohon",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 30,
+      "districtCount": 4,
+      "centroid": [
+        124.95337,
+        10.07564
+      ]
+    },
+    {
+      "psgc": "806409000",
+      "name": "Malitbog",
+      "rawName": "Malitbog",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 37,
+      "districtCount": 4,
+      "centroid": [
+        124.96872,
+        10.17764
+      ]
+    },
+    {
+      "psgc": "806410000",
+      "name": "Padre Burgos",
+      "rawName": "Padre Burgos",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 11,
+      "districtCount": 3,
+      "centroid": [
+        125.01534,
+        10.05009
+      ]
+    },
+    {
+      "psgc": "806411000",
+      "name": "Pintuyan",
+      "rawName": "Pintuyan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 23,
+      "districtCount": 3,
+      "centroid": [
+        125.24329,
+        9.96367
+      ]
+    },
+    {
+      "psgc": "806412000",
+      "name": "Saint Bernard",
+      "rawName": "Saint Bernard",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 30,
+      "districtCount": 4,
+      "centroid": [
+        125.11658,
+        10.31027
+      ]
+    },
+    {
+      "psgc": "806413000",
+      "name": "San Francisco",
+      "rawName": "San Francisco",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 22,
+      "districtCount": 3,
+      "centroid": [
+        125.16182,
+        10.06751
+      ]
+    },
+    {
+      "psgc": "806414000",
+      "name": "San Juan",
+      "rawName": "San Juan",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 18,
+      "districtCount": 3,
+      "centroid": [
+        125.19323,
+        10.26738
+      ]
+    },
+    {
+      "psgc": "806415000",
+      "name": "San Ricardo",
+      "rawName": "San Ricardo",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 15,
+      "districtCount": 3,
+      "centroid": [
+        125.26873,
+        9.97547
+      ]
+    },
+    {
+      "psgc": "806416000",
+      "name": "Silago",
+      "rawName": "Silago",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 15,
+      "districtCount": 3,
+      "centroid": [
+        125.15284,
+        10.52391
+      ]
+    },
+    {
+      "psgc": "806417000",
+      "name": "Sogod",
+      "rawName": "Sogod",
+      "provincialDistrict": "2nd District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 45,
+      "districtCount": 4,
+      "centroid": [
+        124.98615,
+        10.41832
+      ]
+    },
+    {
+      "psgc": "806418000",
+      "name": "Tomas Oppus",
+      "rawName": "Tomas Oppus",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 29,
+      "districtCount": 4,
+      "centroid": [
+        124.95452,
+        10.28154
+      ]
+    },
+    {
+      "psgc": "806419000",
+      "name": "Limasawa",
+      "rawName": "Limasawa",
+      "provincialDistrict": "1st District",
+      "division": "DepEd Southern Leyte Division",
+      "barangayCount": 6,
+      "districtCount": 2,
+      "centroid": [
+        125.07108,
+        9.93075
+      ]
+    }
+  ],
+  "barangays": [
+    {
+      "psgc": "806401001",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Amagusan",
+      "centroid": [
+        125.24093,
+        10.26396
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806401002",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Calintaan",
+      "centroid": [
+        125.24223,
+        10.27291
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806401003",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Canlabian",
+      "centroid": [
+        125.24331,
+        10.2687
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806401004",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Capacuhan",
+      "centroid": [
+        125.23085,
+        10.29258
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806401006",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Kagingkingan",
+      "centroid": [
+        125.22213,
+        10.28176
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806401007",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Lewing",
+      "centroid": [
+        125.26155,
+        10.29382
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806401008",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Lo-ok",
+      "centroid": [
+        125.25734,
+        10.28592
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806401009",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Mahalo",
+      "centroid": [
+        125.26105,
+        10.30067
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806401010",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Mainit",
+      "centroid": [
+        125.2493,
+        10.29615
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806401011",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Manigawong",
+      "centroid": [
+        125.22974,
+        10.30916
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806401012",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Poblacion",
+      "centroid": [
+        125.2495,
+        10.27519
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806401013",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "San Vicente",
+      "centroid": [
+        125.25582,
+        10.27012
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806401014",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Tagup-on",
+      "centroid": [
+        125.24923,
+        10.28042
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806401015",
+      "muniPsgc": "806401000",
+      "muniName": "Anahawan",
+      "name": "Cogon",
+      "centroid": [
+        125.24003,
+        10.25783
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402001",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Banahao",
+      "centroid": [
+        124.89786,
+        10.42242
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402002",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Baugo",
+      "centroid": [
+        124.90856,
+        10.3889
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402003",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Beniton",
+      "centroid": [
+        124.93159,
+        10.37274
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402004",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Buenavista",
+      "centroid": [
+        124.92116,
+        10.34068
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402005",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Bunga",
+      "centroid": [
+        124.92254,
+        10.2982
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402006",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Casao",
+      "centroid": [
+        124.96189,
+        10.37042
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402007",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Catmon",
+      "centroid": [
+        124.9094,
+        10.354
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402008",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Catoogan",
+      "centroid": [
+        124.90151,
+        10.36948
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402009",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Cawayanan",
+      "centroid": [
+        124.9416,
+        10.34566
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402010",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Dao",
+      "centroid": [
+        124.94465,
+        10.32458
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402011",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Divisoria",
+      "centroid": [
+        124.9656,
+        10.34032
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402012",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Esperanza",
+      "centroid": [
+        124.9298,
+        10.35433
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402013",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Guinsangaan",
+      "centroid": [
+        124.94802,
+        10.3598
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402014",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Hibagwan",
+      "centroid": [
+        124.91586,
+        10.36235
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402015",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Hilaan",
+      "centroid": [
+        124.91326,
+        10.40842
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402016",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Himakilo",
+      "centroid": [
+        124.9436,
+        10.36787
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402017",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Hitawos",
+      "centroid": [
+        124.90732,
+        10.44478
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402018",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Lanao",
+      "centroid": [
+        124.8896,
+        10.39009
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402019",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Lawgawan",
+      "centroid": [
+        124.91977,
+        10.42404
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402020",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Mahayahay",
+      "centroid": [
+        124.91263,
+        10.3091
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402021",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Malbago",
+      "centroid": [
+        124.92018,
+        10.37798
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402022",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Mauylab",
+      "centroid": [
+        124.95307,
+        10.33177
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402023",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Paku",
+      "centroid": [
+        124.93006,
+        10.31619
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402024",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Pamahawan",
+      "centroid": [
+        124.91153,
+        10.33152
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402025",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Pamigsian",
+      "centroid": [
+        124.90824,
+        10.46385
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402026",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Pangi",
+      "centroid": [
+        124.95585,
+        10.38038
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402027",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Poblacion",
+      "centroid": [
+        124.97014,
+        10.35543
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402028",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Sampongon",
+      "centroid": [
+        124.93158,
+        10.32998
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402029",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "San Vicente",
+      "centroid": [
+        124.95368,
+        10.34279
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402030",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Santa Cruz",
+      "centroid": [
+        124.96453,
+        10.37479
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402031",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Taa",
+      "centroid": [
+        124.94262,
+        10.38014
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402032",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Talisay",
+      "centroid": [
+        124.96358,
+        10.36127
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402033",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Taytagan",
+      "centroid": [
+        124.95703,
+        10.35623
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402034",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Tuburan",
+      "centroid": [
+        124.94899,
+        10.3751
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402035",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Union",
+      "centroid": [
+        124.96037,
+        10.32882
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402036",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Olisihan",
+      "centroid": [
+        124.91292,
+        10.48153
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806402037",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Anahao",
+      "centroid": [
+        124.91431,
+        10.27737
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806402038",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Pong-on",
+      "centroid": [
+        124.89047,
+        10.40784
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806402039",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "San Ramon",
+      "centroid": [
+        124.96519,
+        10.35538
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806402040",
+      "muniPsgc": "806402000",
+      "muniName": "Bontoc",
+      "name": "Santo Niño",
+      "centroid": [
+        124.96773,
+        10.34988
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403001",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Ambacon",
+      "centroid": [
+        125.18526,
+        10.4021
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403002",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Badiangon",
+      "centroid": [
+        125.20308,
+        10.38376
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403003",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Bangcas A",
+      "centroid": [
+        125.19439,
+        10.40027
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403004",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Bangcas B",
+      "centroid": [
+        125.19099,
+        10.40591
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403005",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Biasong",
+      "centroid": [
+        125.21719,
+        10.37603
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403006",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Bugho",
+      "centroid": [
+        125.2146,
+        10.35399
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403007",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Calag-itan",
+      "centroid": [
+        125.16962,
+        10.43439
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403008",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Calayugan",
+      "centroid": [
+        125.19081,
+        10.39327
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403009",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Calinao",
+      "centroid": [
+        125.13366,
+        10.41195
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403010",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Canipaan",
+      "centroid": [
+        125.18754,
+        10.41518
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403011",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Catublian",
+      "centroid": [
+        125.17946,
+        10.38107
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403012",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Ilaya",
+      "centroid": [
+        125.186,
+        10.33475
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403013",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Ingan",
+      "centroid": [
+        125.17589,
+        10.44857
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403014",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Labrador",
+      "centroid": [
+        125.19783,
+        10.39479
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403015",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Lumbog",
+      "centroid": [
+        125.14083,
+        10.38155
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403016",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Manalog",
+      "centroid": [
+        125.19378,
+        10.37688
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403017",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Manlico",
+      "centroid": [
+        125.14499,
+        10.33992
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403018",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Matin-ao",
+      "centroid": [
+        125.16215,
+        10.41886
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403019",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Nava",
+      "centroid": [
+        125.1762,
+        10.31254
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403020",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Nueva Esperanza",
+      "centroid": [
+        125.16679,
+        10.37466
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403021",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Otama",
+      "centroid": [
+        125.20891,
+        10.35989
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403022",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Palongpong",
+      "centroid": [
+        125.17619,
+        10.39418
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403023",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Panalaron",
+      "centroid": [
+        125.20037,
+        10.38959
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403024",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Patong",
+      "centroid": [
+        125.1874,
+        10.3675
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403025",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Poblacion",
+      "centroid": [
+        125.20068,
+        10.3974
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403026",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Pondol",
+      "centroid": [
+        125.17695,
+        10.42075
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403027",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Salog",
+      "centroid": [
+        125.20241,
+        10.39428
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403028",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Salvacion",
+      "centroid": [
+        125.20362,
+        10.36429
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403029",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "San Pablo Island",
+      "centroid": [
+        125.22303,
+        10.43006
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403030",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "San Pedro Island",
+      "centroid": [
+        125.2259,
+        10.46345
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403031",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Santo Niño I",
+      "centroid": [
+        125.20805,
+        10.37756
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403032",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Santo Niño II",
+      "centroid": [
+        125.1591,
+        10.36449
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403033",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Tahusan",
+      "centroid": [
+        125.20955,
+        10.38685
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403034",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Talisay",
+      "centroid": [
+        125.19053,
+        10.41093
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806403035",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Tawog",
+      "centroid": [
+        125.18128,
+        10.41055
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403036",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Toptop",
+      "centroid": [
+        125.19385,
+        10.38553
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403037",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Tuburan",
+      "centroid": [
+        125.17799,
+        10.36164
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806403038",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Union",
+      "centroid": [
+        125.18767,
+        10.38748
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806403039",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Upper Bantawon",
+      "centroid": [
+        125.10093,
+        10.42983
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806403040",
+      "muniPsgc": "806403000",
+      "muniName": "Hinunangan",
+      "name": "Libas",
+      "centroid": [
+        125.14888,
+        10.3543
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404001",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Amaga",
+      "centroid": [
+        125.24728,
+        10.32503
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404002",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Ambao",
+      "centroid": [
+        125.25852,
+        10.33787
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806404003",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "An-an",
+      "centroid": [
+        125.23379,
+        10.37751
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806404004",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Baculod",
+      "centroid": [
+        125.24012,
+        10.3629
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806404005",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Biasong",
+      "centroid": [
+        125.24662,
+        10.33978
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404006",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Bugho",
+      "centroid": [
+        125.227,
+        10.35952
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806404007",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Cabulisan",
+      "centroid": [
+        125.22082,
+        10.33332
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404008",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "District I",
+      "centroid": [
+        125.25311,
+        10.35372
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806404009",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "District II",
+      "centroid": [
+        125.25506,
+        10.34922
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806404010",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "District III",
+      "centroid": [
+        125.24941,
+        10.34902
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806404011",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Hubasan",
+      "centroid": [
+        125.23709,
+        10.32873
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404012",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Cat-iwing",
+      "centroid": [
+        125.2584,
+        10.31004
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806404013",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Lungsodaan",
+      "centroid": [
+        125.24809,
+        10.35757
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806404014",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Navalita",
+      "centroid": [
+        125.23169,
+        10.34955
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404015",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Plaridel",
+      "centroid": [
+        125.24225,
+        10.31371
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806404016",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Sabang",
+      "centroid": [
+        125.25452,
+        10.36302
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806404017",
+      "muniPsgc": "806404000",
+      "muniName": "Hinundayan",
+      "name": "Sagbok",
+      "centroid": [
+        125.25881,
+        10.32236
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806405001",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Biasong",
+      "centroid": [
+        125.0781,
+        10.296
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806405002",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Bogasong",
+      "centroid": [
+        125.07123,
+        10.31422
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806405003",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Cawayan",
+      "centroid": [
+        125.08254,
+        10.2833
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806405004",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Gakat",
+      "centroid": [
+        125.05331,
+        10.39065
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806405005",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Jubas",
+      "centroid": [
+        125.07305,
+        10.30332
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806405006",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Magkasag",
+      "centroid": [
+        125.09155,
+        10.24839
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806405007",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Mayuga",
+      "centroid": [
+        125.08436,
+        10.26475
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806405008",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Nahaong",
+      "centroid": [
+        125.0611,
+        10.37095
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806405009",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Nahulid",
+      "centroid": [
+        125.06496,
+        10.35871
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806405010",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Otikon",
+      "centroid": [
+        125.06821,
+        10.33482
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806405011",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Pangi",
+      "centroid": [
+        125.06707,
+        10.34698
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806405012",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Punta",
+      "centroid": [
+        125.09253,
+        10.2406
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806405013",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Talisay",
+      "centroid": [
+        125.07159,
+        10.30721
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806405014",
+      "muniPsgc": "806405000",
+      "muniName": "Libagon",
+      "name": "Tigbao",
+      "centroid": [
+        125.06753,
+        10.32187
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406001",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Amaga",
+      "centroid": [
+        125.12063,
+        10.18628
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406002",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Anilao",
+      "centroid": [
+        125.14267,
+        10.14563
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406003",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Bahay",
+      "centroid": [
+        125.22691,
+        10.06861
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406004",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Cagbungalon",
+      "centroid": [
+        125.12758,
+        10.11921
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406005",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Calian",
+      "centroid": [
+        125.12245,
+        10.13504
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406006",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Caligangan",
+      "centroid": [
+        125.1946,
+        10.10678
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406007",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Candayuman",
+      "centroid": [
+        125.15464,
+        10.13187
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406008",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Estela",
+      "centroid": [
+        125.1729,
+        10.11758
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406009",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Gud-an",
+      "centroid": [
+        125.12073,
+        10.12659
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406010",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Guintoylan",
+      "centroid": [
+        125.15963,
+        10.12403
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406011",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Himayangan",
+      "centroid": [
+        125.11623,
+        10.19618
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406012",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Ilag",
+      "centroid": [
+        125.103,
+        10.21107
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406013",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Magaupas",
+      "centroid": [
+        125.09933,
+        10.22754
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406014",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Malangsa",
+      "centroid": [
+        125.20792,
+        10.09136
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406015",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Pres. Quezon",
+      "centroid": [
+        125.21729,
+        10.07983
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406016",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Molopolo",
+      "centroid": [
+        125.1318,
+        10.18941
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406017",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Pandan",
+      "centroid": [
+        125.18293,
+        10.11404
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406018",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Poblacion",
+      "centroid": [
+        125.12202,
+        10.15012
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406019",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "President Roxas",
+      "centroid": [
+        125.09994,
+        10.22013
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406020",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "San Isidro",
+      "centroid": [
+        125.13965,
+        10.13129
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806406021",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "San Roque",
+      "centroid": [
+        125.13196,
+        10.16781
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406022",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Tabugon",
+      "centroid": [
+        125.12446,
+        10.17729
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806406023",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Catig",
+      "centroid": [
+        125.20353,
+        10.10463
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806406024",
+      "muniPsgc": "806406000",
+      "muniName": "Liloan",
+      "name": "Fatima",
+      "centroid": [
+        125.12914,
+        10.14834
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407001",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Abgao",
+      "centroid": [
+        124.84374,
+        10.13587
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407002",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Asuncion",
+      "centroid": [
+        124.86591,
+        10.13438
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407003",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bactul II",
+      "centroid": [
+        124.82026,
+        10.19624
+      ],
+      "district": "District 9"
+    },
+    {
+      "psgc": "806407004",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bactul I",
+      "centroid": [
+        124.80305,
+        10.19381
+      ],
+      "district": "District 9"
+    },
+    {
+      "psgc": "806407005",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Badiang",
+      "centroid": [
+        124.80694,
+        10.14565
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407006",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bagtican",
+      "centroid": [
+        124.86517,
+        10.15603
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407007",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Basak",
+      "centroid": [
+        124.90419,
+        10.18808
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407008",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bato II",
+      "centroid": [
+        124.8808,
+        10.18976
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407009",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bato I",
+      "centroid": [
+        124.87687,
+        10.17886
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407010",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Batuan",
+      "centroid": [
+        124.82376,
+        10.15262
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407011",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Baugo",
+      "centroid": [
+        124.8774,
+        10.2339
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806407012",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bilibol",
+      "centroid": [
+        124.76285,
+        10.17909
+      ],
+      "district": "District 10"
+    },
+    {
+      "psgc": "806407013",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Bogo",
+      "centroid": [
+        124.85076,
+        10.15546
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407014",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Cabadiangan",
+      "centroid": [
+        124.89466,
+        10.20083
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407015",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Cabulihan",
+      "centroid": [
+        124.76697,
+        10.15755
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407016",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Cagnituan",
+      "centroid": [
+        124.90911,
+        10.15421
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407017",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Cambooc",
+      "centroid": [
+        124.84108,
+        10.1677
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407018",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Cansirong",
+      "centroid": [
+        124.85912,
+        10.24017
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806407019",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Canturing",
+      "centroid": [
+        124.85728,
+        10.13646
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407020",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Canyuom",
+      "centroid": [
+        124.91251,
+        10.17441
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407021",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Dongon",
+      "centroid": [
+        124.86497,
+        10.16751
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407022",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Gawisan",
+      "centroid": [
+        124.85627,
+        10.21665
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407023",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Guadalupe",
+      "centroid": [
+        124.76561,
+        10.1673
+      ],
+      "district": "District 10"
+    },
+    {
+      "psgc": "806407024",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Hanginan",
+      "centroid": [
+        124.87859,
+        10.14855
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407025",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Hantag",
+      "centroid": [
+        124.83558,
+        10.18273
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407026",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Hinapu Daku",
+      "centroid": [
+        124.92769,
+        10.22786
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407027",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Hinapu Gamay",
+      "centroid": [
+        124.91133,
+        10.24307
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407028",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Ibarra",
+      "centroid": [
+        124.88503,
+        10.13562
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407029",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Isagani",
+      "centroid": [
+        124.87438,
+        10.13413
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407030",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Laboon",
+      "centroid": [
+        124.85676,
+        10.18003
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407031",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Lanao",
+      "centroid": [
+        124.79106,
+        10.15829
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407032",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Libhu",
+      "centroid": [
+        124.79755,
+        10.17762
+      ],
+      "district": "District 9"
+    },
+    {
+      "psgc": "806407033",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Lonoy",
+      "centroid": [
+        124.88927,
+        10.16773
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407034",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Lunas",
+      "centroid": [
+        124.88644,
+        10.25107
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806407035",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Mahayahay",
+      "centroid": [
+        124.79651,
+        10.13995
+      ],
+      "district": "District 9"
+    },
+    {
+      "psgc": "806407036",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Malapoc Norte",
+      "centroid": [
+        124.83996,
+        10.20232
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407037",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Malapoc Sur",
+      "centroid": [
+        124.82989,
+        10.1925
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407038",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Mambajao",
+      "centroid": [
+        124.85504,
+        10.1329
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407039",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Manhilo",
+      "centroid": [
+        124.78857,
+        10.14902
+      ],
+      "district": "District 9"
+    },
+    {
+      "psgc": "806407040",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Mantahan",
+      "centroid": [
+        124.84942,
+        10.13563
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407041",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Maria Clara",
+      "centroid": [
+        124.89952,
+        10.12876
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407042",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Matin-ao",
+      "centroid": [
+        124.83723,
+        10.21828
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407043",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Nasaug",
+      "centroid": [
+        124.85366,
+        10.14244
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407044",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Nati",
+      "centroid": [
+        124.87812,
+        10.20129
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407045",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Nonok Norte",
+      "centroid": [
+        124.89338,
+        10.22687
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407046",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Nonok Sur",
+      "centroid": [
+        124.911,
+        10.21641
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407047",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Panan-awan",
+      "centroid": [
+        124.77748,
+        10.18273
+      ],
+      "district": "District 10"
+    },
+    {
+      "psgc": "806407048",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Pansaan",
+      "centroid": [
+        124.89207,
+        10.21427
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407049",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Pinascohan",
+      "centroid": [
+        124.9001,
+        10.23441
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407050",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Rizal",
+      "centroid": [
+        124.83903,
+        10.14827
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407051",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "San Isidro",
+      "centroid": [
+        124.82704,
+        10.17062
+      ],
+      "district": "District 7"
+    },
+    {
+      "psgc": "806407052",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "San Jose",
+      "centroid": [
+        124.85574,
+        10.19423
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407053",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "San Rafael",
+      "centroid": [
+        124.8685,
+        10.21051
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407054",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Santa Cruz",
+      "centroid": [
+        124.8816,
+        10.22033
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806407055",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Santa Rosa",
+      "centroid": [
+        124.88597,
+        10.14169
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407056",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Santo Niño",
+      "centroid": [
+        124.87994,
+        10.21204
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806407057",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Santo Rosario",
+      "centroid": [
+        124.77542,
+        10.15058
+      ],
+      "district": "District 10"
+    },
+    {
+      "psgc": "806407058",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Soro-soro",
+      "centroid": [
+        124.86586,
+        10.14287
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407059",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tagnipa",
+      "centroid": [
+        124.83659,
+        10.1348
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407060",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tam-is",
+      "centroid": [
+        124.78139,
+        10.16246
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407061",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tawid",
+      "centroid": [
+        124.78006,
+        10.17284
+      ],
+      "district": "District 10"
+    },
+    {
+      "psgc": "806407062",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tigbawan",
+      "centroid": [
+        124.92216,
+        10.19809
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806407063",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tomoy-tomoy",
+      "centroid": [
+        124.81449,
+        10.16229
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407064",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Tunga-tunga",
+      "centroid": [
+        124.83935,
+        10.13436
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407065",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Acasia",
+      "centroid": [
+        124.86767,
+        10.22351
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806407066",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Combado",
+      "centroid": [
+        124.82911,
+        10.13758
+      ],
+      "district": "District 6"
+    },
+    {
+      "psgc": "806407067",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Libertad",
+      "centroid": [
+        124.93982,
+        10.23076
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806407068",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Lib-og",
+      "centroid": [
+        124.81619,
+        10.14035
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806407069",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "Pasay",
+      "centroid": [
+        124.90027,
+        10.123
+      ],
+      "district": "District 5"
+    },
+    {
+      "psgc": "806407070",
+      "muniPsgc": "806407000",
+      "muniName": "Maasin City",
+      "name": "San Agustin",
+      "centroid": [
+        124.91366,
+        10.22797
+      ],
+      "district": "District 8"
+    },
+    {
+      "psgc": "806408001",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Aguinaldo",
+      "centroid": [
+        124.95908,
+        10.06467
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408002",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Amparo",
+      "centroid": [
+        124.90669,
+        10.09582
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408003",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Buscayan",
+      "centroid": [
+        124.96891,
+        10.05839
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408004",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Cambaro",
+      "centroid": [
+        124.95194,
+        10.0987
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408005",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Canlusay",
+      "centroid": [
+        124.96472,
+        10.0608
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408006",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Flordeliz",
+      "centroid": [
+        124.97586,
+        10.05608
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408007",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Ichon",
+      "centroid": [
+        124.90406,
+        10.1109
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408008",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Ilihan",
+      "centroid": [
+        124.93109,
+        10.12761
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408009",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Laray",
+      "centroid": [
+        124.91857,
+        10.12417
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408010",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Lower Villa Jacinta",
+      "centroid": [
+        124.98065,
+        10.04193
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408011",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Mabini",
+      "centroid": [
+        124.91549,
+        10.10532
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408012",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Mohon",
+      "centroid": [
+        124.93343,
+        10.09438
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408013",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Molopolo",
+      "centroid": [
+        124.9574,
+        10.07525
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408015",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Rizal",
+      "centroid": [
+        124.93925,
+        10.09043
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408016",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Salvador",
+      "centroid": [
+        124.97647,
+        10.07394
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408017",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "San Isidro",
+      "centroid": [
+        124.99398,
+        10.05432
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408018",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "San Joaquin",
+      "centroid": [
+        124.9238,
+        10.1007
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408019",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "San Roque",
+      "centroid": [
+        125.00641,
+        10.03566
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408021",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Sindangan",
+      "centroid": [
+        124.94127,
+        10.13391
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408022",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Upper Villa Jacinta",
+      "centroid": [
+        124.98485,
+        10.05515
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408023",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Asuncion",
+      "centroid": [
+        124.9903,
+        10.03869
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408024",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Bagong Silang",
+      "centroid": [
+        124.95374,
+        10.11376
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408025",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Danao",
+      "centroid": [
+        124.93927,
+        10.11469
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408026",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Guadalupe",
+      "centroid": [
+        124.99652,
+        10.04497
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806408027",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "San Vicente Poblacion",
+      "centroid": [
+        124.94505,
+        10.08436
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408028",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Santo Niño",
+      "centroid": [
+        124.90827,
+        10.12354
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408029",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "San Vicente",
+      "centroid": [
+        124.9999,
+        10.05431
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806408030",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Santa Cruz",
+      "centroid": [
+        124.94801,
+        10.07995
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806408031",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Santo Rosario",
+      "centroid": [
+        124.94303,
+        10.08713
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806408032",
+      "muniPsgc": "806408000",
+      "muniName": "Macrohon",
+      "name": "Upper Ichon",
+      "centroid": [
+        124.9117,
+        10.1149
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409001",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Abgao",
+      "centroid": [
+        124.98258,
+        10.17332
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409002",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Aurora",
+      "centroid": [
+        124.9424,
+        10.20871
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409003",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Benit",
+      "centroid": [
+        124.99274,
+        10.13767
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409004",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Caaga",
+      "centroid": [
+        124.9916,
+        10.14489
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409005",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Cabul-anonan",
+      "centroid": [
+        124.99083,
+        10.16279
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409006",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Cadaruhan",
+      "centroid": [
+        124.956,
+        10.21114
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409007",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Candatag",
+      "centroid": [
+        124.9961,
+        10.11999
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409008",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Cantamuac",
+      "centroid": [
+        124.98374,
+        10.11399
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409009",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Caraatan",
+      "centroid": [
+        124.97156,
+        10.13474
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409010",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Concepcion",
+      "centroid": [
+        124.99603,
+        10.12603
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409011",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Guinabonan",
+      "centroid": [
+        124.95987,
+        10.13401
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409012",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Iba",
+      "centroid": [
+        124.97026,
+        10.20363
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409013",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Lambonao",
+      "centroid": [
+        124.97185,
+        10.14825
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409014",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Maningning",
+      "centroid": [
+        124.96874,
+        10.16095
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409015",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Maujo",
+      "centroid": [
+        124.96925,
+        10.21762
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409016",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Pasil",
+      "centroid": [
+        124.99319,
+        10.15544
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409017",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Sabang",
+      "centroid": [
+        124.98864,
+        10.16716
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409018",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "San Antonio",
+      "centroid": [
+        124.99389,
+        10.16067
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409019",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "San Jose",
+      "centroid": [
+        124.99189,
+        10.14892
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409020",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "San Roque",
+      "centroid": [
+        124.99098,
+        10.15335
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409021",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "San Vicente",
+      "centroid": [
+        124.98569,
+        10.18029
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409022",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Sangahon",
+      "centroid": [
+        124.97135,
+        10.17779
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409023",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Santa Cruz",
+      "centroid": [
+        124.96868,
+        10.21159
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409024",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Taliwa",
+      "centroid": [
+        125.00189,
+        10.15839
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409025",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Tigbawan I",
+      "centroid": [
+        124.93552,
+        10.19668
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409026",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Tigbawan II",
+      "centroid": [
+        124.94321,
+        10.17559
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409028",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Timba",
+      "centroid": [
+        124.97373,
+        10.19777
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409029",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Asuncion",
+      "centroid": [
+        124.99481,
+        10.13157
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409030",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Cadaruhan Sur",
+      "centroid": [
+        124.95649,
+        10.20576
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409031",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Fatima",
+      "centroid": [
+        124.95272,
+        10.19889
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409032",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Juangon",
+      "centroid": [
+        124.96574,
+        10.22592
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806409033",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Kauswagan",
+      "centroid": [
+        124.95307,
+        10.19115
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409034",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Mahayahay",
+      "centroid": [
+        124.99271,
+        10.15747
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806409035",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "New Katipunan",
+      "centroid": [
+        124.94727,
+        10.21981
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806409036",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Pancil",
+      "centroid": [
+        124.95508,
+        10.17661
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409037",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "San Isidro",
+      "centroid": [
+        124.95336,
+        10.15044
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806409038",
+      "muniPsgc": "806409000",
+      "muniName": "Malitbog",
+      "name": "Santo Niño",
+      "centroid": [
+        124.97282,
+        10.1888
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806410001",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Buenavista",
+      "centroid": [
+        125.01402,
+        10.03071
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806410002",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Bunga",
+      "centroid": [
+        125.0157,
+        10.09585
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806410003",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Laca",
+      "centroid": [
+        124.99403,
+        10.09095
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806410005",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Lungsodaan",
+      "centroid": [
+        125.01677,
+        10.0585
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806410007",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Poblacion",
+      "centroid": [
+        125.01882,
+        10.03294
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806410010",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "San Juan",
+      "centroid": [
+        125.01052,
+        10.09942
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806410011",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Santa Sofia",
+      "centroid": [
+        125.01595,
+        10.0278
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806410012",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Santo Rosario",
+      "centroid": [
+        125.01139,
+        10.08437
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806410014",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Cantutang",
+      "centroid": [
+        125.01942,
+        10.04042
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806410015",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Dinahugan",
+      "centroid": [
+        125.00942,
+        10.07361
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806410016",
+      "muniPsgc": "806410000",
+      "muniName": "Padre Burgos",
+      "name": "Tangkaan",
+      "centroid": [
+        125.02065,
+        10.01451
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411001",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Badiang",
+      "centroid": [
+        125.26131,
+        9.93102
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411002",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Balongbalong",
+      "centroid": [
+        125.2608,
+        9.92227
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411003",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Buenavista",
+      "centroid": [
+        125.27641,
+        9.94541
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411004",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Bulawan",
+      "centroid": [
+        125.26793,
+        9.95146
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411005",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Canlawis",
+      "centroid": [
+        125.26253,
+        9.93422
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411006",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Catbawan",
+      "centroid": [
+        125.23261,
+        9.98704
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411007",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Caubang",
+      "centroid": [
+        125.25026,
+        9.96716
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411008",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Cogon",
+      "centroid": [
+        125.26101,
+        9.91402
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411009",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Dan-an",
+      "centroid": [
+        125.22985,
+        9.99443
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411011",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Lobo",
+      "centroid": [
+        125.26533,
+        9.91335
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411012",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Mainit",
+      "centroid": [
+        125.26088,
+        9.92628
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411013",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Manglit",
+      "centroid": [
+        125.23524,
+        9.98075
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411014",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Nueva Estrella Sur",
+      "centroid": [
+        125.22573,
+        10.00489
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411015",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Poblacion Ibabao",
+      "centroid": [
+        125.24868,
+        9.94315
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411016",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Poblacion Ubos",
+      "centroid": [
+        125.24917,
+        9.94477
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411017",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Ponod",
+      "centroid": [
+        125.25019,
+        9.95144
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806411019",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Son-ok I",
+      "centroid": [
+        125.24571,
+        9.97275
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411020",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Tautag",
+      "centroid": [
+        125.25625,
+        9.96363
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411021",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Nueva Estrella Norte",
+      "centroid": [
+        125.2194,
+        10.01645
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806411023",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Pociano D. Equipilag",
+      "centroid": [
+        125.26204,
+        9.93851
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411024",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "San Roque",
+      "centroid": [
+        125.2556,
+        9.94445
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411025",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Santa Cruz",
+      "centroid": [
+        125.25517,
+        9.94885
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806411026",
+      "muniPsgc": "806411000",
+      "muniName": "Pintuyan",
+      "name": "Son-ok II",
+      "centroid": [
+        125.23881,
+        9.97523
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412001",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Atuyan",
+      "centroid": [
+        125.10858,
+        10.34137
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412002",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Ayahag",
+      "centroid": [
+        125.11004,
+        10.30792
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412003",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Bantawon",
+      "centroid": [
+        125.11566,
+        10.36915
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412004",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Bolodbolod",
+      "centroid": [
+        125.12612,
+        10.30012
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412005",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Nueva Esperanza",
+      "centroid": [
+        125.11104,
+        10.29436
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412006",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Cabagawan",
+      "centroid": [
+        125.12386,
+        10.34492
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412007",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Carnaga",
+      "centroid": [
+        125.10581,
+        10.3318
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806412008",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Catmon",
+      "centroid": [
+        125.11189,
+        10.35524
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412009",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Guinsaugon",
+      "centroid": [
+        125.12193,
+        10.33196
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412010",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Himatagon",
+      "centroid": [
+        125.13903,
+        10.28084
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412011",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Himbangan",
+      "centroid": [
+        125.1195,
+        10.26929
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412012",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Himos-onan",
+      "centroid": [
+        125.12136,
+        10.35832
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412013",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Hindag-an",
+      "centroid": [
+        125.1187,
+        10.25392
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412014",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Kauswagan",
+      "centroid": [
+        125.091,
+        10.38177
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806412015",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Libas",
+      "centroid": [
+        125.1058,
+        10.36831
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412016",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Lipanto",
+      "centroid": [
+        125.12349,
+        10.22734
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412017",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Magatas",
+      "centroid": [
+        125.10283,
+        10.34574
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806412018",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Magbagacay",
+      "centroid": [
+        125.15157,
+        10.28154
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412019",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Mahayag",
+      "centroid": [
+        125.13381,
+        10.32585
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412020",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Mahayahay",
+      "centroid": [
+        125.1427,
+        10.29568
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412021",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Malibago",
+      "centroid": [
+        125.14526,
+        10.28282
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412022",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Malinao",
+      "centroid": [
+        125.09715,
+        10.36244
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806412023",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Panian",
+      "centroid": [
+        125.11879,
+        10.28299
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412024",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "San Isidro",
+      "centroid": [
+        125.12948,
+        10.28467
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806412025",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Santa Cruz",
+      "centroid": [
+        125.11472,
+        10.38784
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806412026",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Sug-angon",
+      "centroid": [
+        125.1061,
+        10.3195
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806412027",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Tabontabon",
+      "centroid": [
+        125.13936,
+        10.31196
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412028",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Tambis I",
+      "centroid": [
+        125.11966,
+        10.32273
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412029",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Tambis II",
+      "centroid": [
+        125.12236,
+        10.31273
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806412030",
+      "muniPsgc": "806412000",
+      "muniName": "Saint Bernard",
+      "name": "Hinabian",
+      "centroid": [
+        125.09981,
+        10.35509
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806413001",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Anislagon",
+      "centroid": [
+        125.18532,
+        10.06139
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413002",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Bongbong",
+      "centroid": [
+        125.15331,
+        10.08939
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413003",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Central",
+      "centroid": [
+        125.1589,
+        10.05858
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413004",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Dakit",
+      "centroid": [
+        125.17354,
+        10.06392
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413005",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Habay",
+      "centroid": [
+        125.15678,
+        10.06868
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413006",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Marayag",
+      "centroid": [
+        125.20754,
+        10.03098
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413007",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Napantao",
+      "centroid": [
+        125.13784,
+        10.07164
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413008",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Pinamudlan",
+      "centroid": [
+        125.20393,
+        10.03942
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413009",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Santa Paz Norte",
+      "centroid": [
+        125.13721,
+        10.10189
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413010",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Santa Paz Sur",
+      "centroid": [
+        125.12682,
+        10.08551
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413011",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Sudmon",
+      "centroid": [
+        125.13417,
+        10.10751
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413012",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Tinaan",
+      "centroid": [
+        125.15614,
+        10.08219
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413013",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Tuno",
+      "centroid": [
+        125.1915,
+        10.05141
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413014",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Ubos",
+      "centroid": [
+        125.15392,
+        10.05986
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413015",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Bongawisan",
+      "centroid": [
+        125.14614,
+        10.06225
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413016",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Causi",
+      "centroid": [
+        125.20291,
+        10.01604
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413017",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Gabi",
+      "centroid": [
+        125.16882,
+        10.07849
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413018",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Cahayag",
+      "centroid": [
+        125.15274,
+        10.06539
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413019",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Malico",
+      "centroid": [
+        125.21118,
+        10.02192
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806413020",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Pasanon",
+      "centroid": [
+        125.14312,
+        10.09879
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806413021",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Punta",
+      "centroid": [
+        125.17487,
+        10.07043
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806413022",
+      "muniPsgc": "806413000",
+      "muniName": "San Francisco",
+      "name": "Santa Cruz",
+      "centroid": [
+        125.14772,
+        10.09296
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414001",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Agay-ay",
+      "centroid": [
+        125.22047,
+        10.26133
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414002",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Basak",
+      "centroid": [
+        125.18259,
+        10.26036
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414003",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Bobon A",
+      "centroid": [
+        125.2265,
+        10.25903
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414004",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Dayanog",
+      "centroid": [
+        125.18429,
+        10.27485
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414005",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Santa Filomena",
+      "centroid": [
+        125.18187,
+        10.28609
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414006",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Garrido",
+      "centroid": [
+        125.19264,
+        10.26908
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414007",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Minoyho",
+      "centroid": [
+        125.15735,
+        10.27403
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414008",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Pong-oy",
+      "centroid": [
+        125.16267,
+        10.26951
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414009",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "San Jose",
+      "centroid": [
+        125.17555,
+        10.26535
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414010",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "San Vicente",
+      "centroid": [
+        125.19904,
+        10.26368
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414011",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Santa Cruz",
+      "centroid": [
+        125.17716,
+        10.26408
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414012",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Santo Niño",
+      "centroid": [
+        125.1731,
+        10.26646
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414013",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Somoje",
+      "centroid": [
+        125.16481,
+        10.2917
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414014",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Sua",
+      "centroid": [
+        125.212,
+        10.2654
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806414015",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Timba",
+      "centroid": [
+        125.20323,
+        10.26314
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806414016",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Osao",
+      "centroid": [
+        125.17168,
+        10.27185
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414017",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "San Roque",
+      "centroid": [
+        125.17957,
+        10.27139
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806414018",
+      "muniPsgc": "806414000",
+      "muniName": "San Juan",
+      "name": "Bobon B",
+      "centroid": [
+        125.23229,
+        10.25957
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415001",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Benit",
+      "centroid": [
+        125.28396,
+        9.92387
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415002",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Bitoon",
+      "centroid": [
+        125.23341,
+        10.04769
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806415003",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Cabutan",
+      "centroid": [
+        125.28638,
+        9.9148
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806415004",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Camang",
+      "centroid": [
+        125.28877,
+        9.94186
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415005",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Esperanza",
+      "centroid": [
+        125.26658,
+        9.98163
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415007",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Pinut-an",
+      "centroid": [
+        125.2608,
+        9.99889
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415008",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Poblacion",
+      "centroid": [
+        125.27714,
+        9.91772
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806415009",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "San Antonio",
+      "centroid": [
+        125.28022,
+        9.91737
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806415010",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "San Ramon",
+      "centroid": [
+        125.2393,
+        10.03837
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806415011",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Saub",
+      "centroid": [
+        125.23131,
+        10.05497
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806415012",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Timba",
+      "centroid": [
+        125.28926,
+        9.93289
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806415013",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Esperanza Dos",
+      "centroid": [
+        125.26995,
+        9.96834
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806415014",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Kinachawa",
+      "centroid": [
+        125.2441,
+        10.02363
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806415015",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Inolinan",
+      "centroid": [
+        125.27116,
+        9.91897
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806415016",
+      "muniPsgc": "806415000",
+      "muniName": "San Ricardo",
+      "name": "Looc",
+      "centroid": [
+        125.24976,
+        10.01586
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806416002",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Balagawan",
+      "centroid": [
+        125.17013,
+        10.46287
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806416003",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Catmon",
+      "centroid": [
+        125.09445,
+        10.4827
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806416004",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Pob. District I",
+      "centroid": [
+        125.15761,
+        10.51791
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806416005",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Pob. District II",
+      "centroid": [
+        125.15171,
+        10.54646
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806416006",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Hingatungan",
+      "centroid": [
+        125.16573,
+        10.582
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806416007",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Katipunan",
+      "centroid": [
+        125.10206,
+        10.53581
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806416008",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Laguma",
+      "centroid": [
+        125.1597,
+        10.56397
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806416009",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Mercedes",
+      "centroid": [
+        125.16081,
+        10.47846
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806416010",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Puntana",
+      "centroid": [
+        125.13848,
+        10.51881
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806416011",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Salvacion",
+      "centroid": [
+        125.15941,
+        10.56988
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806416012",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Sap-ang",
+      "centroid": [
+        125.15761,
+        10.49004
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806416013",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Sudmon",
+      "centroid": [
+        125.15511,
+        10.50094
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806416014",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Tuba-on",
+      "centroid": [
+        125.14226,
+        10.55952
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806416015",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Tubod",
+      "centroid": [
+        125.13594,
+        10.54615
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806416016",
+      "muniPsgc": "806416000",
+      "muniName": "Silago",
+      "name": "Imelda",
+      "centroid": [
+        125.11476,
+        10.54864
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417001",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Benit",
+      "centroid": [
+        124.97939,
+        10.45373
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417002",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Buac Daku",
+      "centroid": [
+        125.03556,
+        10.41915
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417003",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Buac Gamay",
+      "centroid": [
+        125.00879,
+        10.40311
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417004",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Cabadbaran",
+      "centroid": [
+        124.93886,
+        10.40756
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417005",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Concepcion",
+      "centroid": [
+        124.99808,
+        10.39655
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417006",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Consolacion",
+      "centroid": [
+        125.00892,
+        10.3845
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417007",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Dagsa",
+      "centroid": [
+        124.98754,
+        10.43408
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417008",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Hibod-hibod",
+      "centroid": [
+        125.00083,
+        10.42417
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417009",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Hindangan",
+      "centroid": [
+        124.92902,
+        10.44025
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417010",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Hipantag",
+      "centroid": [
+        124.96485,
+        10.4926
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417011",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Javier",
+      "centroid": [
+        125.02758,
+        10.39158
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417012",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Kahupian",
+      "centroid": [
+        125.01658,
+        10.49484
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417013",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Kanangkaan",
+      "centroid": [
+        125.04048,
+        10.42697
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417014",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Kauswagan",
+      "centroid": [
+        124.94756,
+        10.42802
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417015",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "La Purisima Concepcion",
+      "centroid": [
+        124.99677,
+        10.3851
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417016",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Libas",
+      "centroid": [
+        124.94846,
+        10.39386
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417017",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Lum-an",
+      "centroid": [
+        124.93245,
+        10.4002
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417018",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Mabicay",
+      "centroid": [
+        124.9633,
+        10.38954
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417019",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Mac",
+      "centroid": [
+        125.02406,
+        10.38142
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417020",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Magatas",
+      "centroid": [
+        124.99917,
+        10.43453
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417021",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Mahayahay",
+      "centroid": [
+        125.02529,
+        10.39832
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417022",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Malinao",
+      "centroid": [
+        125.01311,
+        10.39869
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417023",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Maria Plana",
+      "centroid": [
+        125.03283,
+        10.4118
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417024",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Milagroso",
+      "centroid": [
+        124.96524,
+        10.40548
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417025",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Pancho Villa",
+      "centroid": [
+        125.01413,
+        10.45646
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417026",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Pandan",
+      "centroid": [
+        124.98122,
+        10.40004
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417027",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Zone I",
+      "centroid": [
+        124.97954,
+        10.38517
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417028",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Zone II",
+      "centroid": [
+        124.97985,
+        10.38264
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417029",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Zone III",
+      "centroid": [
+        124.98335,
+        10.3832
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417030",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Zone IV",
+      "centroid": [
+        124.98184,
+        10.38643
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417031",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Zone V",
+      "centroid": [
+        124.98655,
+        10.38821
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417032",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Rizal",
+      "centroid": [
+        124.98272,
+        10.39162
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417033",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Salvacion",
+      "centroid": [
+        125.00773,
+        10.39268
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417034",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Francisco Mabuhay",
+      "centroid": [
+        125.02961,
+        10.47988
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806417035",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Isidro",
+      "centroid": [
+        124.98995,
+        10.41671
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417036",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Jose",
+      "centroid": [
+        124.97602,
+        10.38325
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417037",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Juan",
+      "centroid": [
+        125.04599,
+        10.46237
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417038",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Miguel",
+      "centroid": [
+        124.99311,
+        10.40375
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806417039",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Pedro",
+      "centroid": [
+        124.97373,
+        10.38974
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417040",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Roque",
+      "centroid": [
+        124.97867,
+        10.39311
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417041",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "San Vicente",
+      "centroid": [
+        125.05199,
+        10.44093
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417042",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Santa Maria",
+      "centroid": [
+        124.95313,
+        10.40182
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417043",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Suba",
+      "centroid": [
+        125.0085,
+        10.41754
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806417044",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Tampoong",
+      "centroid": [
+        124.97146,
+        10.38129
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806417045",
+      "muniPsgc": "806417000",
+      "muniName": "Sogod",
+      "name": "Olisihan",
+      "centroid": [
+        125.01054,
+        10.43439
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418001",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Anahawan",
+      "centroid": [
+        124.96678,
+        10.3017
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418002",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Banday",
+      "centroid": [
+        124.97495,
+        10.30504
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418003",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Bogo",
+      "centroid": [
+        124.97529,
+        10.30146
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418004",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Cabascan",
+      "centroid": [
+        124.96469,
+        10.31013
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418005",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Camansi",
+      "centroid": [
+        124.94788,
+        10.2908
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806418006",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Cambite",
+      "centroid": [
+        124.97282,
+        10.3123
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418007",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Canlupao",
+      "centroid": [
+        124.96282,
+        10.24018
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418008",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Carnaga",
+      "centroid": [
+        124.93481,
+        10.2853
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806418009",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Cawayan",
+      "centroid": [
+        124.95392,
+        10.30176
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418010",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Hinagtikan",
+      "centroid": [
+        124.94824,
+        10.26732
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418011",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Hinapo",
+      "centroid": [
+        124.93856,
+        10.24721
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418012",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Hugpa",
+      "centroid": [
+        124.92359,
+        10.26358
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418013",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Iniguihan Pob.",
+      "centroid": [
+        124.97379,
+        10.30943
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418014",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Looc",
+      "centroid": [
+        124.97155,
+        10.26184
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418015",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Maanyag",
+      "centroid": [
+        124.95793,
+        10.31669
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418016",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Maslog",
+      "centroid": [
+        124.96569,
+        10.27585
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418017",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Punong",
+      "centroid": [
+        124.9723,
+        10.24458
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418018",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Rizal",
+      "centroid": [
+        124.94754,
+        10.27905
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418019",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "San Isidro",
+      "centroid": [
+        124.96459,
+        10.25461
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418020",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "San Miguel",
+      "centroid": [
+        124.96911,
+        10.28661
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418021",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Tinago",
+      "centroid": [
+        124.97118,
+        10.31655
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418022",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Biasong",
+      "centroid": [
+        124.94163,
+        10.30268
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806418023",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Higosoan",
+      "centroid": [
+        124.96628,
+        10.32227
+      ],
+      "district": "District 3"
+    },
+    {
+      "psgc": "806418024",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Mag-ata",
+      "centroid": [
+        124.97327,
+        10.2484
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806418025",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "San Antonio",
+      "centroid": [
+        124.96861,
+        10.29491
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418026",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "San Roque",
+      "centroid": [
+        124.96862,
+        10.26804
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806418027",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Luan",
+      "centroid": [
+        124.94877,
+        10.31616
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806418028",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "Mapgap",
+      "centroid": [
+        124.95253,
+        10.28387
+      ],
+      "district": "District 4"
+    },
+    {
+      "psgc": "806418029",
+      "muniPsgc": "806418000",
+      "muniName": "Tomas Oppus",
+      "name": "San Agustin",
+      "centroid": [
+        124.97448,
+        10.30737
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806419001",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "Cabulihan",
+      "centroid": [
+        125.0725,
+        9.91171
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806419002",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "Lugsongan",
+      "centroid": [
+        125.07785,
+        9.92454
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806419003",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "Magallanes",
+      "centroid": [
+        125.07594,
+        9.90708
+      ],
+      "district": "District 1"
+    },
+    {
+      "psgc": "806419004",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "San Agustin",
+      "centroid": [
+        125.06973,
+        9.94872
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806419005",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "San Bernardo",
+      "centroid": [
+        125.06664,
+        9.94566
+      ],
+      "district": "District 2"
+    },
+    {
+      "psgc": "806419006",
+      "muniPsgc": "806419000",
+      "muniName": "Limasawa",
+      "name": "Triana",
+      "centroid": [
+        125.07306,
+        9.92938
+      ],
+      "district": "District 2"
+    }
+  ]
+}
