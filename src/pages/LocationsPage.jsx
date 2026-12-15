@@ -13,6 +13,20 @@ export default function LocationsPage() {
     [geoIndex.barangays, selectedMuni]
   );
 
+  const schCountByDistrict = useMemo(() => {
+    const map = {};
+    for (const s of db.schools) map[s.schoolDistrictId] = (map[s.schoolDistrictId] || 0) + 1;
+    return map;
+  }, [db.schools]);
+
+  const volCountByBgy = useMemo(() => {
+    const map = {};
+    for (const v of activeVolunteers) {
+      if (v.muniPsgc === selectedMuni) map[v.barangayName] = (map[v.barangayName] || 0) + 1;
+    }
+    return map;
+  }, [activeVolunteers, selectedMuni]);
+
   const handleAddSchoolDistrict = (e) => {
     e.preventDefault();
     if (!newDistName.trim()) return;
@@ -63,7 +77,7 @@ export default function LocationsPage() {
           <div style={{ maxHeight: 440, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 6 }}>
             {db.schoolDistricts.map((sd) => {
               const div = divisions.find((d) => d.id === sd.divisionId);
-              const schCount = db.schools.filter((s) => s.schoolDistrictId === sd.id).length;
+              const schCount = schCountByDistrict[sd.id] || 0;
               return (
                 <div
                   key={sd.id}
@@ -119,9 +133,7 @@ export default function LocationsPage() {
               </thead>
               <tbody>
                 {muniBgys.map((b) => {
-                  const vCount = activeVolunteers.filter(
-                    (v) => v.muniPsgc === b.muniPsgc && v.barangayName === b.name
-                  ).length;
+                  const vCount = volCountByBgy[b.name] || 0;
                   return (
                     <tr key={b.psgc}>
                       <td style={{ fontSize: 11.5, color: 'var(--text-muted)' }}>{b.psgc}</td>

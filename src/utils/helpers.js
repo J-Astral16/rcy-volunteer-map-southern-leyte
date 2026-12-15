@@ -1,5 +1,3 @@
-import * as XLSX from 'xlsx';
-
 export const REF_DATE_ISO = '2026-12-15';
 
 export function getCourseComplianceStatus(expiryDate, warningDays = 60) {
@@ -39,7 +37,8 @@ export function getInitials(name = '') {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
-export function exportRowsToXlsx(rows, filename = 'rcy-export.xlsx', sheetName = 'Data') {
+export async function exportRowsToXlsx(rows, filename = 'rcy-export.xlsx', sheetName = 'Data') {
+  const XLSX = await import('xlsx');
   const ws = XLSX.utils.json_to_sheet(rows);
   const wb = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, ws, sheetName.slice(0, 31));

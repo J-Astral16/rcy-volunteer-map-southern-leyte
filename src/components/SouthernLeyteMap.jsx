@@ -27,6 +27,8 @@ const DISTRICT_DOT_COLORS = {
   'District 10': '#0284c7',
 };
 
+const SVG_W = 860;
+const SVG_H = 620;
 const geoCache = {};
 
 function getBbox(features) {
@@ -59,11 +61,10 @@ function makeProjector(bbox, width, height, pad = 34) {
   const offsetX = (width - spanX * scale) / 2;
   const offsetY = (height - spanY * scale) / 2;
 
-  return ([lng, lat]) => {
-    const x = offsetX + (lng - bbox.minX) * cosLat * scale;
-    const y = offsetY + (bbox.maxY - lat) * scale;
-    return [x, y];
-  };
+  return ([lng, lat]) => [
+    offsetX + (lng - bbox.minX) * cosLat * scale,
+    offsetY + (bbox.maxY - lat) * scale,
+  ];
 }
 
 function geomToPath(geom, project) {
@@ -85,7 +86,11 @@ function geomToPath(geom, project) {
   return '';
 }
 
-export default function SouthernLeyteMap({
+export default function SouthernLeyteMap(props) {
+  return <MapViewport key={props.selectedMuniPsgc || 'province'} {...props} />;
+}
+
+function MapViewport({
   selectedMuniPsgc,
   selectedDistrict,
   selectedBarangay,
@@ -103,34 +108,22 @@ export default function SouthernLeyteMap({
   volunteers,
   schools,
 }) {
-  const [geoData, setGeoData] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const base = import.meta.env.BASE_URL || '/';
+  const url = selectedMuniPsgc
+    ? `${base}geo/municities/${selectedMuniPsgc}.json`
+    : `${base}geo/southern-leyte-municipalities.json`;
+
+  const [geoData, setGeoData] = useState(() => geoCache[url] || null);
+  const [loading, setLoading] = useState(() => !geoCache[url]);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [hoverInfo, setHoverInfo] = useState(null);
   const dragRef = useRef(null);
-
-  const SVG_W = 860;
-  const SVG_H = 620;
+  const rafRef = useRef(null);
 
   useEffect(() => {
+    if (geoCache[url]) return;
     let cancelled = false;
-    const base = import.meta.env.BASE_URL || '/';
-    const url = selectedMuniPsgc
-      ? `${base}geo/municities/${selectedMuniPsgc}.json`
-      : `${base}geo/southern-leyte-municipalities.json`;
-
-    setZoom(1);
-    setPan({ x: 0, y: 0 });
-    setHoverInfo(null);
-
-    if (geoCache[url]) {
-      setGeoData(geoCache[url]);
-      setLoading(false);
-      return;
-    }
-
-    setLoading(true);
     fetch(url)
       .then((r) => r.json())
       .then((json) => {
@@ -147,7 +140,7 @@ export default function SouthernLeyteMap({
     return () => {
       cancelled = true;
     };
-  }, [selectedMuniPsgc]);
+  }, [url]);
 
   const volByMuni = useMemo(() => {
     const map = {};
@@ -178,10 +171,9 @@ export default function SouthernLeyteMap({
 
   const bgyLookup = useMemo(() => {
     const map = {};
+    if (!selectedMuniPsgc) return map;
     for (const b of barangays) {
-      if (b.muniPsgc === selectedMuniPsgc) {
-        map[b.name] = b;
-      }
+      if (b.muniPsgc === selectedMuniPsgc) map[b.name] = b;
     }
     return map;
   }, [barangays, selectedMuniPsgc]);
@@ -197,7 +189,35 @@ export default function SouthernLeyteMap({
     return makeProjector(bbox, SVG_W, SVG_H, 36);
   }, [geoData]);
 
-  // Compute District label positions in Municipality view
+  // Precompute SVG paths & coordinates once per GeoJSON load (zero work on hover/pan/zoom)
+  const projectedFeatures = useMemo(() => {
+    if (!geoData?.features?.length || !projection) return [];
+    return geoData.features.map((feat) => {
+      const psgc = String(feat.properties.adm4_psgc || feat.properties.adm3_psgc);
+      const bName = feat.properties.adm4_en;
+      const bInfo = bName ? bgyLookup[bName] : null;
+      const labelPos = bInfo ? projection(bInfo.centroid) : null;
+      return {
+        psgc,
+        adm3Psgc: String(feat.properties.adm3_psgc),
+        adm3Name: feat.properties.adm3_en,
+        bName,
+        dist: bInfo?.district || 'District 1',
+        area: feat.properties.area_crs || 0,
+        labelPos,
+        d: geomToPath(feat.geometry, projection),
+      };
+    });
+  }, [geoData, projection, bgyLookup]);
+
+  const projectedMuniLabels = useMemo(() => {
+    if (selectedMuniPsgc || !projection) return [];
+    return municipalities.map((m) => {
+      const [x, y] = projection(m.centroid);
+      return { ...m, x, y };
+    });
+  }, [selectedMuniPsgc, municipalities, projection]);
+
   const districtBadges = useMemo(() => {
     if (!selectedMuniPsgc || !projection) return [];
     const groups = {};
@@ -214,10 +234,15 @@ export default function SouthernLeyteMap({
     });
   }, [selectedMuniPsgc, barangays, projection]);
 
-  const muniSchools = useMemo(
-    () => (selectedMuniPsgc ? schools.filter((s) => s.muniPsgc === selectedMuniPsgc) : []),
-    [schools, selectedMuniPsgc]
-  );
+  const projectedSchoolPins = useMemo(() => {
+    if (!selectedMuniPsgc || !projection) return [];
+    return schools
+      .filter((s) => s.muniPsgc === selectedMuniPsgc)
+      .map((s) => {
+        const [sx, sy] = projection(s.coordinates);
+        return { ...s, sx, sy };
+      });
+  }, [schools, selectedMuniPsgc, projection]);
 
   const handleWheel = (e) => {
     e.preventDefault();
@@ -235,7 +260,12 @@ export default function SouthernLeyteMap({
     const dx = e.clientX - dragRef.current.startX;
     const dy = e.clientY - dragRef.current.startY;
     if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dragRef.current.moved = true;
-    setPan({ x: dragRef.current.origX + dx, y: dragRef.current.origY + dy });
+    const nextX = dragRef.current.origX + dx;
+    const nextY = dragRef.current.origY + dy;
+    if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    rafRef.current = requestAnimationFrame(() => {
+      setPan({ x: nextX, y: nextY });
+    });
   };
 
   const handleMouseUp = () => {
@@ -374,24 +404,22 @@ export default function SouthernLeyteMap({
             >
               {/* PROVINCE VIEW: 19 Municipalities */}
               {!selectedMuniPsgc &&
-                geoData.features.map((feat) => {
-                  const psgc = String(feat.properties.adm3_psgc);
-                  const muni = muniLookup[psgc];
-                  const d = geomToPath(feat.geometry, projection);
-                  const count = volByMuni[psgc] || 0;
-                  const schInfo = schoolsByMuni[psgc] || { total: 0, active: 0 };
+                projectedFeatures.map((pf) => {
+                  const muni = muniLookup[pf.adm3Psgc];
+                  const count = volByMuni[pf.adm3Psgc] || 0;
+                  const schInfo = schoolsByMuni[pf.adm3Psgc] || { total: 0, active: 0 };
 
                   return (
                     <path
-                      key={psgc}
-                      d={d}
-                      fill={getProvinceFill(psgc)}
+                      key={pf.adm3Psgc}
+                      d={pf.d}
+                      fill={getProvinceFill(pf.adm3Psgc)}
                       stroke="#475569"
                       strokeWidth={1.1 / zoom}
                       style={{ cursor: 'pointer', transition: 'fill 0.15s' }}
                       onMouseEnter={() =>
                         setHoverInfo({
-                          title: muni?.name || feat.properties.adm3_en,
+                          title: muni?.name || pf.adm3Name,
                           sub:
                             mapMode === 'school'
                               ? `${schInfo.total} schools (${schInfo.active} active RCY) · ${muni?.provincialDistrict}`
@@ -401,7 +429,7 @@ export default function SouthernLeyteMap({
                       onMouseLeave={() => setHoverInfo(null)}
                       onClick={() => {
                         if (dragRef.current?.moved) return;
-                        onSelectMuni(psgc);
+                        onSelectMuni(pf.adm3Psgc);
                       }}
                     />
                   );
@@ -409,8 +437,7 @@ export default function SouthernLeyteMap({
 
               {/* PROVINCE VIEW LABELS */}
               {!selectedMuniPsgc &&
-                municipalities.map((m) => {
-                  const [x, y] = projection(m.centroid);
+                projectedMuniLabels.map((m) => {
                   const val =
                     mapMode === 'school'
                       ? `${schoolsByMuni[m.psgc]?.total || 0} sch`
@@ -418,7 +445,7 @@ export default function SouthernLeyteMap({
                   return (
                     <g
                       key={`lbl-${m.psgc}`}
-                      transform={`translate(${x}, ${y})`}
+                      transform={`translate(${m.x}, ${m.y})`}
                       style={{ pointerEvents: 'none' }}
                     >
                       <text
@@ -451,25 +478,17 @@ export default function SouthernLeyteMap({
 
               {/* MUNICIPALITY VIEW: Barangays grouped by District */}
               {selectedMuniPsgc &&
-                geoData.features.map((feat) => {
-                  const bName = feat.properties.adm4_en;
-                  const bInfo = bgyLookup[bName];
-                  const dist = bInfo?.district || 'District 1';
-                  const vCount = volByBgy[bName] || 0;
-                  const isDistSel = selectedDistrict === dist;
-                  const isBgySel = selectedBarangay === bName;
+                projectedFeatures.map((pf) => {
+                  const vCount = volByBgy[pf.bName] || 0;
+                  const isDistSel = selectedDistrict === pf.dist;
+                  const isBgySel = selectedBarangay === pf.bName;
                   const isGap = highlightGaps && vCount === 0;
-
-                  const baseFill = isGap
-                    ? '#fef2f2'
-                    : DISTRICT_COLORS[dist] || '#e5e7eb';
-
-                  const d = geomToPath(feat.geometry, projection);
+                  const baseFill = isGap ? '#fef2f2' : DISTRICT_COLORS[pf.dist] || '#e5e7eb';
 
                   return (
                     <path
-                      key={feat.properties.adm4_psgc}
-                      d={d}
+                      key={pf.psgc}
+                      d={pf.d}
                       fill={baseFill}
                       fillOpacity={selectedDistrict && !isDistSel ? 0.5 : 0.92}
                       stroke={isBgySel ? '#c8102e' : isGap ? '#ef4444' : isDistSel ? '#1e293b' : '#64748b'}
@@ -478,34 +497,30 @@ export default function SouthernLeyteMap({
                       style={{ cursor: 'pointer', transition: 'fill-opacity 0.15s' }}
                       onMouseEnter={() =>
                         setHoverInfo({
-                          title: `Brgy. ${bName}`,
-                          sub: `${dist} · ${vCount} volunteer${vCount === 1 ? '' : 's'}${vCount === 0 ? ' (Gap: 0 coverage)' : ''}`,
+                          title: `Brgy. ${pf.bName}`,
+                          sub: `${pf.dist} · ${vCount} volunteer${vCount === 1 ? '' : 's'}${vCount === 0 ? ' (Gap: 0 coverage)' : ''}`,
                         })
                       }
                       onMouseLeave={() => setHoverInfo(null)}
                       onClick={() => {
                         if (dragRef.current?.moved) return;
-                        onSelectDistrict(dist);
-                        onSelectBarangay(bName);
+                        onSelectDistrict(pf.dist);
+                        onSelectBarangay(pf.bName);
                       }}
                     />
                   );
                 })}
 
-              {/* BARANGAY LABELS (larger polygons or zoomed in) */}
+              {/* BARANGAY LABELS */}
               {selectedMuniPsgc &&
-                geoData.features.map((feat) => {
-                  const area = feat.properties.area_crs || 0;
-                  if (zoom < 1.35 && area < 1800000) return null;
-                  const bName = feat.properties.adm4_en;
-                  const bInfo = bgyLookup[bName];
-                  if (!bInfo) return null;
-                  const [x, y] = projection(bInfo.centroid);
+                projectedFeatures.map((pf) => {
+                  if (!pf.labelPos) return null;
+                  if (zoom < 1.35 && pf.area < 1800000) return null;
                   return (
                     <text
-                      key={`blbl-${feat.properties.adm4_psgc}`}
-                      x={x}
-                      y={y}
+                      key={`blbl-${pf.psgc}`}
+                      x={pf.labelPos[0]}
+                      y={pf.labelPos[1]}
                       textAnchor="middle"
                       fontSize={7 / zoom}
                       fontWeight="600"
@@ -515,7 +530,7 @@ export default function SouthernLeyteMap({
                       paintOrder="stroke"
                       style={{ pointerEvents: 'none', textTransform: 'uppercase' }}
                     >
-                      {bName}
+                      {pf.bName}
                     </text>
                   );
                 })}
@@ -523,8 +538,7 @@ export default function SouthernLeyteMap({
               {/* SCHOOL MODE PINS inside Municipality */}
               {selectedMuniPsgc &&
                 mapMode === 'school' &&
-                muniSchools.map((sch) => {
-                  const [sx, sy] = projection(sch.coordinates);
+                projectedSchoolPins.map((sch) => {
                   const isSel = selectedSchoolId === sch.id;
                   const color =
                     sch.rcyCouncilStatus === 'Active Council'
@@ -535,7 +549,7 @@ export default function SouthernLeyteMap({
                   return (
                     <g
                       key={sch.id}
-                      transform={`translate(${sx}, ${sy})`}
+                      transform={`translate(${sch.sx}, ${sch.sy})`}
                       style={{ cursor: 'pointer' }}
                       onMouseEnter={() =>
                         setHoverInfo({

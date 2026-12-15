@@ -9,54 +9,91 @@ export default function ReportsPage() {
   const warningDays = db.settings?.expiryWarningDays || 60;
 
   const muniRows = useMemo(() => {
+    const volsByMuni = {};
+    for (const v of activeVolunteers) {
+      if (!volsByMuni[v.muniPsgc]) {
+        volsByMuni[v.muniPsgc] = { total: 0, school: 0, comm: 0, active: 0, inactive: 0, bgys: new Set() };
+      }
+      const g = volsByMuni[v.muniPsgc];
+      g.total++;
+      if (v.basis === 'School-Based') g.school++;
+      else g.comm++;
+      if (v.status === 'Active') g.active++;
+      else g.inactive++;
+      g.bgys.add(v.barangayName);
+    }
+    const schByMuni = {};
+    for (const s of db.schools) {
+      if (!schByMuni[s.muniPsgc]) schByMuni[s.muniPsgc] = { total: 0, active: 0 };
+      schByMuni[s.muniPsgc].total++;
+      if (s.rcyCouncilStatus === 'Active Council') schByMuni[s.muniPsgc].active++;
+    }
     return geoIndex.municipalities.map((m) => {
-      const vols = activeVolunteers.filter((v) => v.muniPsgc === m.psgc);
-      const schs = db.schools.filter((s) => s.muniPsgc === m.psgc);
-      const activeCouncils = schs.filter((s) => s.rcyCouncilStatus === 'Active Council').length;
-      const bgysWithVol = new Set(vols.map((v) => v.barangayName)).size;
+      const vg = volsByMuni[m.psgc] || { total: 0, school: 0, comm: 0, active: 0, inactive: 0, bgys: new Set() };
+      const sg = schByMuni[m.psgc] || { total: 0, active: 0 };
       return {
         municipality: m.name,
         provincialDistrict: m.provincialDistrict,
-        totalVolunteers: vols.length,
-        schoolBased: vols.filter((v) => v.basis === 'School-Based').length,
-        commBased: vols.filter((v) => v.basis === 'Community-Based').length,
-        active: vols.filter((v) => v.status === 'Active').length,
-        inactive: vols.filter((v) => v.status === 'Inactive').length,
-        barangayCoverage: `${bgysWithVol} / ${m.barangayCount}`,
-        schools: schs.length,
-        activeCouncils,
+        totalVolunteers: vg.total,
+        schoolBased: vg.school,
+        commBased: vg.comm,
+        active: vg.active,
+        inactive: vg.inactive,
+        barangayCoverage: `${vg.bgys.size} / ${m.barangayCount}`,
+        schools: sg.total,
+        activeCouncils: sg.active,
       };
     });
   }, [geoIndex.municipalities, activeVolunteers, db.schools]);
 
   const districtRows = useMemo(() => {
+    const divLookup = Object.fromEntries(divisions.map((d) => [d.id, d.shortName]));
+    const schBySd = {};
+    for (const s of db.schools) {
+      if (!schBySd[s.schoolDistrictId]) schBySd[s.schoolDistrictId] = { total: 0, active: 0, target: 0 };
+      schBySd[s.schoolDistrictId].total++;
+      if (s.rcyCouncilStatus === 'Active Council') schBySd[s.schoolDistrictId].active++;
+      else if (s.rcyCouncilStatus === 'Target / No Council') schBySd[s.schoolDistrictId].target++;
+    }
+    const volBySd = {};
+    for (const v of activeVolunteers) {
+      if (v.schoolDistrict) volBySd[v.schoolDistrict] = (volBySd[v.schoolDistrict] || 0) + 1;
+    }
     return db.schoolDistricts.map((sd) => {
-      const div = divisions.find((d) => d.id === sd.divisionId);
-      const schs = db.schools.filter((s) => s.schoolDistrictId === sd.id);
-      const activeC = schs.filter((s) => s.rcyCouncilStatus === 'Active Council').length;
-      const vols = activeVolunteers.filter((v) => v.schoolDistrict === sd.name).length;
+      const sg = schBySd[sd.id] || { total: 0, active: 0, target: 0 };
       return {
         district: sd.name,
-        division: div?.shortName || '',
-        totalSchools: schs.length,
-        activeCouncils: activeC,
-        targetSchools: schs.filter((s) => s.rcyCouncilStatus === 'Target / No Council').length,
-        coveragePct: schs.length ? Math.round((activeC / schs.length) * 100) : 0,
-        rcyVolunteers: vols,
+        division: divLookup[sd.divisionId] || '',
+        totalSchools: sg.total,
+        activeCouncils: sg.active,
+        targetSchools: sg.target,
+        coveragePct: sg.total ? Math.round((sg.active / sg.total) * 100) : 0,
+        rcyVolunteers: volBySd[sd.name] || 0,
       };
     });
   }, [db.schoolDistricts, db.schools, divisions, activeVolunteers]);
 
   const categoryRows = useMemo(() => {
+    const byCat = {};
+    for (const v of activeVolunteers) {
+      for (const name of v.categories || []) {
+        if (!byCat[name]) byCat[name] = { total: 0, active: 0, school: 0, comm: 0 };
+        const g = byCat[name];
+        g.total++;
+        if (v.status === 'Active') g.active++;
+        if (v.basis === 'School-Based') g.school++;
+        else g.comm++;
+      }
+    }
     return db.categories.map((c) => {
-      const vols = activeVolunteers.filter((v) => (v.categories || []).includes(c.name));
+      const g = byCat[c.name] || { total: 0, active: 0, school: 0, comm: 0 };
       return {
         category: c.name,
         description: c.description,
-        total: vols.length,
-        active: vols.filter((v) => v.status === 'Active').length,
-        schoolBased: vols.filter((v) => v.basis === 'School-Based').length,
-        commBased: vols.filter((v) => v.basis === 'Community-Based').length,
+        total: g.total,
+        active: g.active,
+        schoolBased: g.school,
+        commBased: g.comm,
       };
     });
   }, [db.categories, activeVolunteers]);

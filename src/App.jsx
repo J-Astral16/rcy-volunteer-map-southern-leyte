@@ -1,28 +1,37 @@
-import React, { useState } from 'react';
+import React, { useState, Suspense, lazy } from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import LoginPage from './pages/LoginPage';
 import Sidebar from './components/Sidebar';
 import Topbar from './components/Topbar';
 import MapDashboardPage from './pages/MapDashboardPage';
-import VolunteersPage from './pages/VolunteersPage';
-import RegisterVolunteerPage from './pages/RegisterVolunteerPage';
-import ReportsPage from './pages/ReportsPage';
-import LocationsPage from './pages/LocationsPage';
-import CategoriesCoursesPage from './pages/CategoriesCoursesPage';
-import SchoolsPage from './pages/SchoolsPage';
-import ArchivedVolunteersPage from './pages/ArchivedVolunteersPage';
-import ExcelImportPage from './pages/ExcelImportPage';
-import UsersPage from './pages/UsersPage';
-import ActivityLogPage from './pages/ActivityLogPage';
-import BackupsPage from './pages/BackupsPage';
-import SettingsPermissionsPage from './pages/SettingsPermissionsPage';
 import VolunteerDetailModal from './components/VolunteerDetailModal';
+
+const VolunteersPage = lazy(() => import('./pages/VolunteersPage'));
+const RegisterVolunteerPage = lazy(() => import('./pages/RegisterVolunteerPage'));
+const ReportsPage = lazy(() => import('./pages/ReportsPage'));
+const LocationsPage = lazy(() => import('./pages/LocationsPage'));
+const CategoriesCoursesPage = lazy(() => import('./pages/CategoriesCoursesPage'));
+const SchoolsPage = lazy(() => import('./pages/SchoolsPage'));
+const ArchivedVolunteersPage = lazy(() => import('./pages/ArchivedVolunteersPage'));
+const ExcelImportPage = lazy(() => import('./pages/ExcelImportPage'));
+const UsersPage = lazy(() => import('./pages/UsersPage'));
+const ActivityLogPage = lazy(() => import('./pages/ActivityLogPage'));
+const BackupsPage = lazy(() => import('./pages/BackupsPage'));
+const SettingsPermissionsPage = lazy(() => import('./pages/SettingsPermissionsPage'));
+
+function PageLoader() {
+  return (
+    <div className="card card-pad" style={{ color: 'var(--text-muted)', fontSize: 13 }}>
+      Loading module...
+    </div>
+  );
+}
 
 function Shell() {
   const { currentUser, geoIndex, archiveVolunteer } = useApp();
   const [activePage, setActivePage] = useState('map');
   const [selectedMuniPsgc, setSelectedMuniPsgc] = useState('806407000'); // Default Maasin City
-  const [volFilterPreset, setVolFilterPreset] = useState(null);
+  const [volFilterState, setVolFilterState] = useState({ preset: null, key: 0 });
   const [editingVolunteer, setEditingVolunteer] = useState(null);
   const [quickInspectVol, setQuickInspectVol] = useState(null);
 
@@ -34,6 +43,7 @@ function Shell() {
 
   const handleNavigate = (pageId) => {
     if (pageId === 'register') setEditingVolunteer(null);
+    if (pageId === 'volunteers') setVolFilterState((prev) => ({ preset: null, key: prev.key + 1 }));
     setActivePage(pageId);
   };
 
@@ -73,39 +83,41 @@ function Shell() {
               selectedMuniPsgc={selectedMuniPsgc}
               onSelectMuniPsgc={setSelectedMuniPsgc}
               onOpenVolunteersFiltered={(preset) => {
-                setVolFilterPreset(preset);
+                setVolFilterState((prev) => ({ preset, key: prev.key + 1 }));
                 setActivePage('volunteers');
               }}
               onEditVolunteer={handleEditVolunteer}
             />
           )}
-          {activePage === 'volunteers' && (
-            <VolunteersPage
-              initialFilter={volFilterPreset}
-              onClearInitialFilter={() => setVolFilterPreset(null)}
-              onNavigateRegister={() => handleNavigate('register')}
-              onEditVolunteer={handleEditVolunteer}
-            />
-          )}
-          {activePage === 'register' && (
-            <RegisterVolunteerPage
-              editingVolunteer={editingVolunteer}
-              onDone={() => {
-                setEditingVolunteer(null);
-                setActivePage('volunteers');
-              }}
-            />
-          )}
-          {activePage === 'reports' && <ReportsPage />}
-          {activePage === 'locations' && <LocationsPage />}
-          {activePage === 'categories' && <CategoriesCoursesPage />}
-          {activePage === 'schools' && <SchoolsPage onNavigateImport={() => setActivePage('import')} />}
-          {activePage === 'archived' && <ArchivedVolunteersPage />}
-          {activePage === 'import' && <ExcelImportPage />}
-          {activePage === 'users' && <UsersPage />}
-          {activePage === 'logs' && <ActivityLogPage />}
-          {activePage === 'backups' && <BackupsPage />}
-          {activePage === 'settings' && <SettingsPermissionsPage />}
+          <Suspense fallback={<PageLoader />}>
+            {activePage === 'volunteers' && (
+              <VolunteersPage
+                key={volFilterState.key}
+                initialFilter={volFilterState.preset}
+                onNavigateRegister={() => handleNavigate('register')}
+                onEditVolunteer={handleEditVolunteer}
+              />
+            )}
+            {activePage === 'register' && (
+              <RegisterVolunteerPage
+                editingVolunteer={editingVolunteer}
+                onDone={() => {
+                  setEditingVolunteer(null);
+                  setActivePage('volunteers');
+                }}
+              />
+            )}
+            {activePage === 'reports' && <ReportsPage />}
+            {activePage === 'locations' && <LocationsPage />}
+            {activePage === 'categories' && <CategoriesCoursesPage />}
+            {activePage === 'schools' && <SchoolsPage onNavigateImport={() => setActivePage('import')} />}
+            {activePage === 'archived' && <ArchivedVolunteersPage />}
+            {activePage === 'import' && <ExcelImportPage />}
+            {activePage === 'users' && <UsersPage />}
+            {activePage === 'logs' && <ActivityLogPage />}
+            {activePage === 'backups' && <BackupsPage />}
+            {activePage === 'settings' && <SettingsPermissionsPage />}
+          </Suspense>
         </main>
       </div>
 

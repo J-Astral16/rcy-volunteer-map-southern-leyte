@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo } from 'react';
 import {
   Search,
   Download,
@@ -34,15 +34,6 @@ export default function VolunteersPage({
 
   const PAGE_SIZE = 15;
   const warningDays = db.settings?.expiryWarningDays || 60;
-
-  useEffect(() => {
-    if (initialFilter) {
-      if (initialFilter.muniPsgc !== undefined) setMuniFilter(initialFilter.muniPsgc);
-      if (initialFilter.certAlert !== undefined) setCertFilter(initialFilter.certAlert);
-      setPage(1);
-      onClearInitialFilter?.();
-    }
-  }, [initialFilter, onClearInitialFilter]);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();

@@ -138,27 +138,48 @@ export default function MapDashboardPage({
     };
   }, [effectiveDistrict, muniBarangays, scopedVolunteers, stats.total]);
 
+  const volCountsBySchool = useMemo(() => {
+    const map = {};
+    for (const v of activeVolunteers) {
+      if (v.schoolId) map[v.schoolId] = (map[v.schoolId] || 0) + 1;
+    }
+    return map;
+  }, [activeVolunteers]);
+
   const categoryCounts = useMemo(() => {
-    return db.categories.map((cat) => ({
-      ...cat,
-      count: scopedVolunteers.filter((v) => (v.categories || []).includes(cat.name)).length,
-    }));
+    const counts = {};
+    for (const v of scopedVolunteers) {
+      for (const c of v.categories || []) {
+        counts[c] = (counts[c] || 0) + 1;
+      }
+    }
+    return db.categories.map((cat) => ({ ...cat, count: counts[cat.name] || 0 }));
   }, [db.categories, scopedVolunteers]);
 
   const divisionSummary = useMemo(() => {
-    return divisions.map((div) => {
-      const list = db.schools.filter((s) => s.divisionId === div.id);
-      const active = list.filter((s) => s.rcyCouncilStatus === 'Active Council').length;
-      return { ...div, total: list.length, active };
-    });
+    const byDiv = {};
+    for (const s of db.schools) {
+      if (!byDiv[s.divisionId]) byDiv[s.divisionId] = { total: 0, active: 0 };
+      byDiv[s.divisionId].total++;
+      if (s.rcyCouncilStatus === 'Active Council') byDiv[s.divisionId].active++;
+    }
+    return divisions.map((div) => ({
+      ...div,
+      total: byDiv[div.id]?.total || 0,
+      active: byDiv[div.id]?.active || 0,
+    }));
   }, [divisions, db.schools]);
 
   const muniLeaderboard = useMemo(() => {
+    const volCounts = {};
+    for (const v of activeVolunteers) volCounts[v.muniPsgc] = (volCounts[v.muniPsgc] || 0) + 1;
+    const schCounts = {};
+    for (const s of db.schools) schCounts[s.muniPsgc] = (schCounts[s.muniPsgc] || 0) + 1;
     return geoIndex.municipalities
       .map((m) => ({
         ...m,
-        volCount: activeVolunteers.filter((v) => v.muniPsgc === m.psgc).length,
-        schoolCount: db.schools.filter((s) => s.muniPsgc === m.psgc).length,
+        volCount: volCounts[m.psgc] || 0,
+        schoolCount: schCounts[m.psgc] || 0,
       }))
       .sort((a, b) => b.volCount - a.volCount);
   }, [geoIndex.municipalities, activeVolunteers, db.schools]);
@@ -521,7 +542,7 @@ export default function MapDashboardPage({
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 6, maxHeight: 260, overflowY: 'auto' }}>
                 {scopedSchools.map((sch) => {
-                  const vCount = activeVolunteers.filter((v) => v.schoolId === sch.id).length;
+                  const vCount = volCountsBySchool[sch.id] || 0;
                   return (
                     <button
                       key={sch.id}

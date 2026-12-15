@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import * as XLSX from 'xlsx';
 import { FileSpreadsheet, Upload, Download, CheckCircle2, AlertCircle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { exportRowsToXlsx } from '../utils/helpers';
@@ -60,7 +59,7 @@ export default function ExcelImportPage() {
     setMessage(null);
     setFileName(file.name);
     try {
-      const buf = await file.arrayBuffer();
+      const [XLSX, buf] = await Promise.all([import('xlsx'), file.arrayBuffer()]);
       const wb = XLSX.read(buf);
       const sheet = wb.Sheets[wb.SheetNames[0]];
       const rows = XLSX.utils.sheet_to_json(sheet, { defval: '' });
